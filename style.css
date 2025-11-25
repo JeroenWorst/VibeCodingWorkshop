@@ -912,3 +912,47 @@ input[type="text"]:focus {
   color: #444;
   font-size: 1.2rem;
 }
+
+/* Monkey throwing animation styles */
+.monkey-thrower {
+  position: fixed;
+  font-size: 3rem;
+  z-index: 10000;
+  pointer-events: none;
+  user-select: none;
+  animation: monkeyBounce 0.5s ease-in-out;
+}
+
+.thrown-fruit {
+  position: fixed;
+  font-size: 2rem;
+  z-index: 10001;
+  pointer-events: none;
+  user-select: none;
+}
+
+@keyframes monkeyBounce {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-15px) scale(1.15);
+  }
+}
+
+/* Basket indicator animation when item is added */
+.basket-indicator {
+  animation: basketPop 0.5s ease-out;
+}
+
+@keyframes basketPop {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.3);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
