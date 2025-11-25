@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fruit Slot Machine - Try Your Luck! 🎰</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header role="banner">
+      <div class="header-center">
+        <a href="index.html" class="logo" aria-label="Go to homepage">
+          <img
+            src="img/fruit-shop-logo.webp"
+            class="logo-img"
+            alt="Fruit Shop Logo"
+          />
+          <span class="products-text" style="text-align: center">
+            View Products
+          </span>
+        </a>
+        <nav role="navigation" aria-label="Main navigation">
+          <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="bundles.html">Bundles</a>
+            <a href="personality-quiz.html" class="quiz-link">🌟 Fruit Quiz</a>
+            <a href="subscription.html" class="subscription-link">🍎 Subscription</a>
+            <a href="slot-machine.html" class="slot-link active">🎰 Slot Machine</a>
+          </div>
+          <a
+            href="basket.html"
+            class="basket-link"
+            aria-label="View shopping basket"
+            style="position: relative"
+          >
+            <img
+              src="img/basket-icon.png"
+              class="basket-img"
+              alt="Shopping basket icon"
+            />
+            <span class="basket-text">View shopping basket</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+    <main id="main-content" role="main">
+      <div class="content-box slot-machine-container">
+        <h1>🎰 Fruit Slot Machine 🎰</h1>
+        <p class="slot-description">Spin the reels and win fruits! Match 3 of a kind to win big!</p>
+        
+        <div class="slot-machine">
+          <div class="slot-reels">
+            <div class="slot-reel" id="reel1">
+              <div class="slot-symbol">🍏</div>
+              <div class="slot-symbol">🍌</div>
+              <div class="slot-symbol">🍋</div>
+            </div>
+            <div class="slot-reel" id="reel2">
+              <div class="slot-symbol">🍏</div>
+              <div class="slot-symbol">🍌</div>
+              <div class="slot-symbol">🍋</div>
+            </div>
+            <div class="slot-reel" id="reel3">
+              <div class="slot-symbol">🍏</div>
+              <div class="slot-symbol">🍌</div>
+              <div class="slot-symbol">🍋</div>
+            </div>
+          </div>
+          
+          <div class="slot-result" id="slotResult"></div>
+          
+          <button id="spinButton" class="spin-button" aria-label="Spin the slot machine">
+            🎰 SPIN 🎰
+          </button>
+        </div>
+        
+        <div class="slot-rules">
+          <h2>How to Play</h2>
+          <ul>
+            <li>🍏🍏🍏 = Win 3 Apples!</li>
+            <li>🍌🍌🍌 = Win 3 Bananas!</li>
+            <li>🍋🍋🍋 = Win 3 Lemons!</li>
+            <li>Any 2 matching = Win 1 of that fruit!</li>
+            <li>All different = Try again!</li>
+          </ul>
+        </div>
+      </div>
+    </main>
+    <script src="shop.js"></script>
+    <script src="slot-machine.js"></script>
+  </body>
+</html>
+
